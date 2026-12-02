@@ -1,0 +1,23 @@
+{
+  "task": {"goal": null, "acceptance": null, "kind": "single", "inputs_file": null},
+  "harness": {"name": "current", "entrypoint": null, "resolved_version": null},
+  "resource": {
+    "mode": null, "provider": null, "model": null, "billing_source": "unknown",
+    "identity_evidence": [],
+    "api": {"connection_ref": null, "endpoint": null, "credential_ref": null}
+  },
+  "reasoning": {"native": true, "effort": "xhigh", "explicit_user_override": null},
+  "execution": {
+    "work_dir": null, "concurrency": 1,
+    "concurrency_decision": {"source": null, "instruction": null},
+    "api_request_concurrency": null,
+    "timeout_seconds_per_case": 1800,
+    "max_model_calls_per_case": 30, "candidates_per_problem": 1
+  },
+  "tools": {"required": [], "available": []},
+  "preflight": {"status": "pending", "evidence_files": [], "reasoning_history": "unverified"},
+  "output": {
+    "format": "task_specific",
+    "writeback": {"enabled": false, "destination": null, "fields": null, "authorization": null}
+  }
+}
