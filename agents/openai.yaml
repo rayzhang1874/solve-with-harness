@@ -1,0 +1,4 @@
+interface:
+  display_name: "Solve with Harness"
+  short_description: "选择现有会话或指定 API，结合 harness 与工具求解、验证并批量执行"
+  default_prompt: "使用 $solve-with-harness，结合我指定或现有的 harness 和模型资源，选择合适的工具与验证方法解题；需要批量运行时，为每道题建立独立会话。"
